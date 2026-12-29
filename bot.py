@@ -95,7 +95,7 @@ def main():
             
         try:
             pos_data = api_request("GET", "/v1/positions", api_url, api_key)
-            pos_list = pos_data if isinstance(pos_data, list) else pos_data.get("positions", [])
+            pos_list = pos_data if isinstance(pos_data, list) else (pos_data.get("positions") or pos_data.get("items", []))
             for p in pos_list:
                 sym = p.get("symbol")
                 qty = float(p.get("qty", p.get("quantity", 0.0)))
@@ -165,11 +165,12 @@ def main():
         diff = target_notional - current_notional
         adjustment = diff * 0.5  # move halfway toward target
         
-        # Clamp adjustment to max $1500 per run
-        if adjustment > 1500.0:
-            adjustment = 1500.0
-        elif adjustment < -1500.0:
-            adjustment = -1500.0
+        # Clamp adjustment to the per-run tranche cap (default $1500)
+        tranche_cap = float(os.environ.get("MAX_TRANCHE_USD", "1500"))
+        if adjustment > tranche_cap:
+            adjustment = tranche_cap
+        elif adjustment < -tranche_cap:
+            adjustment = -tranche_cap
             
         print(f"Decision: {sym} price={price:.2f} cur_qty={current_qty} cur_notional={current_notional:.2f} target_notional={target_notional:.2f} adj_notional={adjustment:.2f}")
         

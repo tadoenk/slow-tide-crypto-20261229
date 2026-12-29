@@ -1,5 +1,7 @@
 # Predicted Crypto Paper Trading - Week 02 Entry
 
+![predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)
+
 ## Strategy Overview
 This entry implements a patient, diversified spot crypto basket trading strategy across five liquid major pairs:
 - **BTC-USD** (Weight: 0.34)
