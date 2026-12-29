@@ -2,6 +2,9 @@
 
 ![predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)
 ![rank](https://make.fun/badge/predicted-crypto-week-02/tadoenk/slow-tide-crypto-20261229/rank.svg)
+![reward](https://make.fun/badge/predicted-crypto-week-02/tadoenk/slow-tide-crypto-20261229/reward.svg)
+
+Entry for [predicted-crypto-week-02 on make.fun](https://make.fun/bounty/predicted-crypto-week-02).
 
 ## Strategy Overview
 This entry implements a patient, diversified spot crypto basket trading strategy across five liquid major pairs:
