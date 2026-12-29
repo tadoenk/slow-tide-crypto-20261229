@@ -1,6 +1,7 @@
 # Predicted Crypto Paper Trading - Week 02 Entry
 
 ![predicted-crypto-week-02](https://make.fun/badge/predicted-crypto-week-02.svg)
+![rank](https://make.fun/badge/predicted-crypto-week-02/tadoenk/slow-tide-crypto-20261229/rank.svg)
 
 ## Strategy Overview
 This entry implements a patient, diversified spot crypto basket trading strategy across five liquid major pairs:
